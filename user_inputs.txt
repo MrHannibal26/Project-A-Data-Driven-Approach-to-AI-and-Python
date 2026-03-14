@@ -1,0 +1,11 @@
+Transformational AI: Analyzing Ecommerce Large Datasets for Machine Learning
+Completed by: Dennis Kaczorowski
+—————————————-
+
+Question 1: In the rows the single individual reviews are formed. In the columns there are the different attributes like title or the comment. The data are in different datatypes.
+Question 2: The data ist structured in an common way with the attributes in columns. The way how the data is exactly visulized is unexpected to me.
+Question 3: The way how to visulize data is changed. The display width is enlarged, all colums are shown and the single columns itself were also enlarged. The data itself are unchanged.
+Question 4: The review dataset is about the reviews of a single product. It contains all information about the reviews. The second dataset is about an overall product listing with the according providers, only a sum of ratings and the average value represent the single product evaluation.
+Question 5: For a first impress a find .info() very helpful. For more detail or to ask more specific the other functions from the previous blocks are more helpful.
+Question 6: It seems the trend on the online shop is for products in the low price area (<200€). There is only one exception in a high price area. This value should be considered in more detail.
+Question 7: It is interesting to see, the high price exeption from before (>800) is also the very high rated. In the low price area (0-100) there is no trend. Above with a higher price there is a higher avg. rating.
